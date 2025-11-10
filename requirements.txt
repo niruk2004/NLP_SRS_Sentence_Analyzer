@@ -1,0 +1,14 @@
+spacy
+language-tool-python
+pandas
+tabulate
+
+
+
+#you have to download the english version in this. Run the command below
+python -m spacy download en_core_web_sm
+
+#gen ai 
+pip install google-generativeai
+
+#you have to set the geminin API key on your powershell.

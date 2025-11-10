@@ -1,0 +1,6 @@
+The system shall allow users to register and log in.
+The software shall have the capability to monitor all transactions and generate detailed audit logs for compliance purposes.
+The software shall monitor transactions and it shall generate audit logs.
+Ensure data integrity.
+The module should provide automatic report generation which can be customized by the administrator.
+This sentence is supposed to be an example for a sentence which is really long and is used to show the length issue in the results. 

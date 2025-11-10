@@ -1,0 +1,29 @@
+Sentence,Word Count,Clauses,Parse Depth,Complexity,Length Issue,Grammar Issues,Suggested Simplification
+The system shall allow users to register and log in,10,2,4,1.06,No issue,0,"Here are a few options, depending on the desired emphasis:
+
+**Most Common & Concise for SRS:**
+
+*   **""The system shall provide user registration and login.""** (Focuses on the feature the system offers)
+*   **""Users shall be able to register and log in.""** (Focuses on the user's capability)
+
+**Slightly different phrasing:**
+
+*   ""The system shall support user registration and login.""
+*   ""The system shall enable user registration and login."""
+The software shall have the capability to monitor all transactions and generate detailed audit logs for compliance purposes,18,2,8,1.3,No issue,0,**The software shall monitor all transactions and generate audit logs for compliance.**
+The software shall monitor transactions and it shall generate audit logs,11,2,3,1.03,No issue,1,The software shall monitor transactions and generate audit logs.
+Ensure data integrity,3,1,3,0.55,Too short,0,
+The module should provide automatic report generation which can be customized by the administrator,14,1,6,0.78,No issue,0,
+This sentence is supposed to be an example for a sentence which is really long and is used to show the length issue in the results,26,1,12,1.14,Too long,0,"Here are a few options, choose the one that best fits the surrounding context in your SRS:
+
+**Option 1 (Most direct):**
+""This sentence demonstrates excessive length in results.""
+
+**Option 2 (Slightly more formal):**
+""This sentence illustrates excessive length in results.""
+
+**Option 3 (Focus on the problem):**
+""This sentence highlights a length issue in results.""
+
+**Option 4 (As an illustrative example):**
+""Example: Excessive sentence length in results."""

@@ -1,0 +1,25 @@
+Sentence,Word Count,Clauses,Parse Depth,Complexity,Length Issue,Grammar Issues,Suggested Simplification
+The system shall allow users to register and log in,10,2,4,1.06,No issue,0,"Here are a few options, choose the one that best fits the exact nuance you want:
+
+*   **The system shall enable user registration and login.** (Most common and direct for SRS)
+*   **The system shall support user registration and login.** (Similar to above)
+*   **The system shall provide user registration and login.** (Also very clear)"
+The software shall have the capability to monitor all transactions and generate detailed audit logs for compliance purposes,18,2,8,1.3,No issue,0,"**Simplified:**
+
+The software shall monitor all transactions and generate detailed audit logs for compliance."
+The software shall monitor transactions and it shall generate audit logs,11,2,3,1.03,No issue,1,"Here are a few options, choose the one that best fits the exact nuance you intend:
+
+**Most Direct Simplification:**
+
+*   ""The software shall monitor transactions and generate audit logs.""
+
+**Slightly more concise (implying logs are a result of monitoring):**
+
+*   ""The software shall monitor transactions, generating audit logs.""
+
+**If ""The software shall"" is implied by the requirement numbering (e.g., in a bullet point list):**
+
+*   ""Monitor transactions and generate audit logs."""
+Ensure data integrity,3,1,3,0.55,Too short,0,
+The module should provide automatic report generation which can be customized by the administrator,14,1,6,0.78,No issue,0,
+This sentence is supposed to be an example for a sentence which is really long and is used to show the length issue in the results,26,1,12,1.14,Too long,0,**This example demonstrates issues with excessive text length in results.**
